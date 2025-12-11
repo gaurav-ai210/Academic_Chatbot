@@ -1,0 +1,16 @@
+Flask
+flask-cors
+openai
+google-generativeai
+python-dotenv
+requests
+chromadb
+langchain
+langchain-community
+pypdf
+python-docx
+tiktoken
+sentence-transformers
+faiss-cpu
+PyPDF2
+gunicorn
